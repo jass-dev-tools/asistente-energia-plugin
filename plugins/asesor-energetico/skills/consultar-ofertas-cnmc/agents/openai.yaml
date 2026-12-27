@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consultar ofertas de la CNMC"
+  short_description: "Busca tarifas y distingue las que compensan excedentes"
+  default_prompt: "Usa $consultar-ofertas-cnmc para buscar tarifas con mi perfil y revisar la compensación de excedentes."

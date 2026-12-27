@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analizar oferta eléctrica"
+  short_description: "Revisa precios, condiciones y compensación de excedentes"
+  default_prompt: "Usa $analizar-oferta para explicar los precios, descuentos, permanencia y condiciones solares de esta tarifa."

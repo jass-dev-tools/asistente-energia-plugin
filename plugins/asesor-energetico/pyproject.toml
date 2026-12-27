@@ -1,0 +1,11 @@
+[project]
+name = "asistente-energia"
+version = "1.0.0b1"
+requires-python = ">=3.11"
+dependencies = [
+    "keyring>=25 ; sys_platform == 'darwin'",
+    "pillow>=11",
+    "pypdf>=6",
+    "pypdfium2>=4.30",
+    "zxing-cpp>=2.3",
+]

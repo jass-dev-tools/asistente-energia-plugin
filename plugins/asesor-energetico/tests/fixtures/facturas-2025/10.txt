@@ -1,0 +1,1 @@
+https://comparador.cnmc.gob.es/comparador/QRE?cp=08001&peaje=18&com=R2-000&tc=E0&pP1=3.45&pP2=4.60&iniA=2024-01-01&finA=2025-01-01&caP1=800&caP2=1000&caP3=1200&cfP1=31&cfP2=62&cfP3=62&iniF=2025-10-01&finF=2025-11-01&imp=50&tf=N&fFact=2025-11-01

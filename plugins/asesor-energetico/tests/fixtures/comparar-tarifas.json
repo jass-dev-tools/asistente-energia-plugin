@@ -1,0 +1,79 @@
+{
+  "periodos": [
+    {
+      "inicio": "2026-03-31", "fin": "2026-04-30",
+      "kwh": {"P1": 50, "P2": 60, "P3": 90},
+      "potencia_kw": {"P1": 4, "P2": 4},
+      "excedentes_kwh": 600,
+      "alquiler_eur": "0.80", "iee_pct": 5, "minimo_iee_eur_mwh": 1, "iva_pct": 20
+    },
+    {
+      "inicio": "2026-04-30", "fin": "2026-05-31",
+      "kwh": {"P1": 50, "P2": 60, "P3": 90},
+      "potencia_kw": {"P1": 4, "P2": 4},
+      "excedentes_kwh": 200,
+      "alquiler_eur": "0.80", "iee_pct": 5, "minimo_iee_eur_mwh": 1, "iva_pct": 20
+    }
+  ],
+  "actual": {
+    "nombre": "Contrato actual", "bateria": false,
+    "condiciones": [
+      {
+        "inicio": "2026-03-31", "fin": "2026-04-30",
+        "energia_eur_kwh": "0.15", "descuento_energia_pct": 0,
+        "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+        "precio_excedentes_eur_kwh": "0.03", "cargos_suministro_eur": 0, "servicios_eur": 0
+      },
+      {
+        "inicio": "2026-04-30", "fin": "2026-05-31",
+        "energia_eur_kwh": "0.15", "descuento_energia_pct": 0,
+        "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+        "precio_excedentes_eur_kwh": "0.03", "cargos_suministro_eur": 0, "servicios_eur": 0
+      }
+    ]
+  },
+  "ofertas": [
+    {
+      "nombre": "Solar por franjas", "cambio_eur": 0,
+      "bateria": {
+        "abono": "remanente_integro", "uso": "siguiente_periodo",
+        "caducidad_meses": 6, "saldos_iniciales": []
+      },
+      "condiciones": [
+        {
+          "inicio": "2026-03-31", "fin": "2026-04-30",
+          "energia_eur_kwh": {"P1": "0.18", "P2": "0.14", "P3": "0.10"},
+          "descuento_energia_pct": 10,
+          "potencia": {"P1": {"eur_kw_anio": "32.85", "dias_anio": 365}, "P2": {"eur_kw_dia": "0.02"}},
+          "precio_excedentes_eur_kwh": "0.05", "cargos_suministro_eur": 0, "servicios_eur": 0,
+          "cuota_bateria_eur": 3, "aplicable_bateria_eur": 8
+        },
+        {
+          "inicio": "2026-04-30", "fin": "2026-05-31",
+          "energia_eur_kwh": {"P1": "0.18", "P2": "0.14", "P3": "0.10"},
+          "descuento_energia_pct": 0,
+          "potencia": {"P1": {"eur_kw_anio": "32.85", "dias_anio": 365}, "P2": {"eur_kw_dia": "0.02"}},
+          "precio_excedentes_eur_kwh": "0.05", "cargos_suministro_eur": 0, "servicios_eur": 0,
+          "cuota_bateria_eur": 3, "aplicable_bateria_eur": 5
+        }
+      ]
+    },
+    {
+      "nombre": "Fija 24 horas", "cambio_eur": 0, "bateria": false,
+      "condiciones": [
+        {
+          "inicio": "2026-03-31", "fin": "2026-04-30",
+          "energia_eur_kwh": "0.12", "descuento_energia_pct": 0,
+          "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+          "precio_excedentes_eur_kwh": "0.05", "cargos_suministro_eur": 0, "servicios_eur": 0
+        },
+        {
+          "inicio": "2026-04-30", "fin": "2026-05-31",
+          "energia_eur_kwh": "0.12", "descuento_energia_pct": 0,
+          "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+          "precio_excedentes_eur_kwh": "0.05", "cargos_suministro_eur": 0, "servicios_eur": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "comunes": {
+    "potencia_kw": {"P1": 4, "P2": 4},
+    "alquiler_eur": 0, "iee_pct": 0, "minimo_iee_eur_mwh": 0, "iva_pct": 0
+  },
+  "actual": {
+    "nombre": "Fija ficticia", "bateria": false,
+    "condiciones_comunes": {
+      "energia_eur_kwh": "0.20", "descuento_energia_pct": 0,
+      "potencia": {"P1": {"eur_kw_dia": 0}, "P2": {"eur_kw_dia": 0}},
+      "precio_excedentes_eur_kwh": "0.05", "cargos_suministro_eur": 0, "servicios_eur": 0
+    }
+  },
+  "ofertas": [
+    {
+      "nombre": "PVPC de prueba", "apta": true, "bateria": false, "cambio_eur": 0,
+      "horaria": {"modalidad": "pvpc"},
+      "condiciones_comunes": {
+        "descuento_energia_pct": 0,
+        "potencia": {"P1": {"eur_kw_dia": 0}, "P2": {"eur_kw_dia": 0}},
+        "cargos_suministro_eur": 0, "servicios_eur": 0
+      }
+    }
+  ]
+}

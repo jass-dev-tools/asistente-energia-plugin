@@ -1,0 +1,31 @@
+{
+  "inicio": "2026-12-31",
+  "fin": "2027-12-31",
+  "objetivo": "anual",
+  "fecha_decision": "2026-12-25",
+  "condiciones_confirmadas": true,
+  "sin_permanencia": false,
+  "actual": {"nombre": "Contrato actual", "coste_eur": 720},
+  "presupuestos": [
+    {
+      "nombre": "A · Con mantenimiento",
+      "coste_eur": 600,
+      "servicios_eur": 180,
+      "cambio_eur": 0,
+      "permanencia": false
+    },
+    {
+      "nombre": "B · Estable",
+      "coste_eur": 648,
+      "cambio_eur": 0,
+      "permanencia": false
+    },
+    {
+      "nombre": "C · Bienvenida",
+      "coste_eur": 750,
+      "promocion_eur": 120,
+      "cambio_eur": 0,
+      "permanencia": true
+    }
+  ]
+}

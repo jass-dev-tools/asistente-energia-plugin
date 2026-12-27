@@ -1,0 +1,20 @@
+{
+  "name": "energia",
+  "interface": {
+    "displayName": "Energía doméstica"
+  },
+  "plugins": [
+    {
+      "name": "asesor-energetico",
+      "source": {
+        "source": "local",
+        "path": "./plugins/asesor-energetico"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

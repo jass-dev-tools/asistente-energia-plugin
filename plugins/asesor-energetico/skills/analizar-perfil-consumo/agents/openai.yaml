@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analizar perfil de consumo"
+  short_description: "Compara consumo y vertidos por hora, estación y año"
+  default_prompt: "Usa $analizar-perfil-consumo para revisar mi histórico local e identificar cuándo uso más energía de la red y cuándo tengo excedentes."

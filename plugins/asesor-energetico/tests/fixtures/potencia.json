@@ -1,0 +1,15 @@
+{
+  "contrato": {
+    "peaje": "2.0TD",
+    "potencia_kw": {"P1": 5, "P2": 5},
+    "maxima_kw": {"P1": 3.46, "P2": 5.4},
+    "periodo_maximas": "ultimo_anio",
+    "precio_potencia_eur_kw_anio": {"P1": 30, "P2": 12}
+  },
+  "uso_representativo": true,
+  "margen_kw": 0.5,
+  "coste_cambio_eur": 10,
+  "escenarios": [
+    {"P1": 4, "P2": 4}
+  ]
+}

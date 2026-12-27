@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimizar potencia"
+  short_description: "Estudia la potencia en punta y valle y su coste"
+  default_prompt: "Usa $optimizar-potencia para comprobar si puedo reducir la potencia de mi contrato y cuánto ahorraría."

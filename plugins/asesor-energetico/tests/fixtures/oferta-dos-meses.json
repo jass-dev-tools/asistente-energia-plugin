@@ -1,0 +1,61 @@
+{
+  "completar": {
+    "2025-02-01": {
+      "alquiler_eur": "1.00",
+      "iee_pct": 5,
+      "iva_pct": 20,
+      "minimo_iee_eur_mwh": 1,
+      "excedentes_kwh": 0
+    },
+    "2025-03-01": {
+      "alquiler_eur": "1.00",
+      "iee_pct": 5,
+      "iva_pct": 20,
+      "minimo_iee_eur_mwh": 1,
+      "excedentes_kwh": 0
+    }
+  },
+  "sin_permanencia": true,
+  "ofertas": [
+    {
+      "nombre": "Luz de ejemplo · Fija",
+      "cambio_eur": 10,
+      "permanencia": false,
+      "bateria": false,
+      "condiciones": [
+        {
+          "inicio": "2025-01-01",
+          "fin": "2025-02-01",
+          "energia_eur_kwh": "0.12",
+          "descuento_energia_pct": 0,
+          "potencia": {
+            "P1": {
+              "eur_kw_dia": "0.10"
+            },
+            "P2": {
+              "eur_kw_dia": "0.05"
+            }
+          },
+          "cargos_suministro_eur": 0,
+          "servicios_eur": 0
+        },
+        {
+          "inicio": "2025-02-01",
+          "fin": "2025-03-01",
+          "energia_eur_kwh": "0.12",
+          "descuento_energia_pct": 0,
+          "potencia": {
+            "P1": {
+              "eur_kw_dia": "0.10"
+            },
+            "P2": {
+              "eur_kw_dia": "0.05"
+            }
+          },
+          "cargos_suministro_eur": 0,
+          "servicios_eur": 0
+        }
+      ]
+    }
+  ]
+}

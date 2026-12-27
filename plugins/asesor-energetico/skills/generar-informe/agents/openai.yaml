@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generar informe energético"
+  short_description: "Prepara un informe eléctrico privado en PDF y HTML"
+  default_prompt: "Usa $generar-informe para resumir mis datos locales de electricidad en HTML y PDF."

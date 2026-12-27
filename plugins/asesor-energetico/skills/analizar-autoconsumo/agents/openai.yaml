@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analizar autoconsumo"
+  short_description: "Revisa los excedentes y el saldo de la batería virtual"
+  default_prompt: "Usa $analizar-autoconsumo para revisar mi compensación mensual y valorar la batería virtual."

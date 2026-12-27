@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asesor energético"
+  short_description: "Revisa tu factura y estudia cómo ahorrar en luz"
+  default_prompt: "Usa $asesor-energetico para analizar mi factura y explicarme cómo puedo ahorrar en luz."

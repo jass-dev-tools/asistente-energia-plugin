@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consultar Datadis"
+  short_description: "Comprueba la conexión y revisa el consumo horario"
+  default_prompt: "Usa $consultar-datadis para comprobar mi conexión y decirme cuántos suministros tengo."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recomendar comercializadora"
+  short_description: "Decide si te conviene cambiar de compañía eléctrica"
+  default_prompt: "Usa $recomendar-comercializadora para valorar si me conviene cambiar de compañía con estas ofertas."

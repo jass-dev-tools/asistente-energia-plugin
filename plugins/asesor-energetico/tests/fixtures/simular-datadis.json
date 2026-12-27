@@ -1,0 +1,49 @@
+{
+  "comunes": {
+    "potencia_kw": {"P1": 4, "P2": 4},
+    "alquiler_eur": "1.00",
+    "iee_pct": 5,
+    "minimo_iee_eur_mwh": 1,
+    "iva_pct": 20
+  },
+  "actual": {
+    "nombre": "Ejemplo · Actual",
+    "bateria": false,
+    "condiciones_comunes": {
+      "energia_eur_kwh": "0.15",
+      "descuento_energia_pct": 0,
+      "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+      "precio_excedentes_eur_kwh": "0.03",
+      "cargos_suministro_eur": 0,
+      "servicios_eur": 0
+    }
+  },
+  "ofertas": [
+    {
+      "nombre": "Ejemplo · Fija 24 h",
+      "bateria": false,
+      "cambio_eur": 0,
+      "condiciones_comunes": {
+        "energia_eur_kwh": "0.13",
+        "descuento_energia_pct": 0,
+        "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+        "precio_excedentes_eur_kwh": "0.04",
+        "cargos_suministro_eur": 0,
+        "servicios_eur": 0
+      }
+    },
+    {
+      "nombre": "Ejemplo · Tres franjas",
+      "bateria": false,
+      "cambio_eur": 5,
+      "condiciones_comunes": {
+        "energia_eur_kwh": {"P1": "0.20", "P2": "0.14", "P3": "0.08"},
+        "descuento_energia_pct": 0,
+        "potencia": {"P1": {"eur_kw_dia": "0.10"}, "P2": {"eur_kw_dia": "0.02"}},
+        "precio_excedentes_eur_kwh": "0.05",
+        "cargos_suministro_eur": 0,
+        "servicios_eur": 0
+      }
+    }
+  ]
+}

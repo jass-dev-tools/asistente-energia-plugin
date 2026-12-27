@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analizar factura de luz"
+  short_description: "Lee el contrato y separa consumo facturado e histórico"
+  default_prompt: "Usa $analizar-factura para explicar mi factura de luz y revisar los datos de consumo disponibles."

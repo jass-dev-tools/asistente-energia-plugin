@@ -1,0 +1,28 @@
+{
+  "periodos": [
+    {
+      "inicio": "2026-03-31",
+      "fin": "2026-04-30",
+      "energia_red_eur": "20.00",
+      "excedentes_kwh": "600",
+      "precio_excedentes_eur_kwh": "0.05",
+      "aplicable_bateria_eur": "9.00",
+      "cuota_bateria_eur": "2.00"
+    },
+    {
+      "inicio": "2026-04-30",
+      "fin": "2026-05-31",
+      "energia_red_eur": "30.00",
+      "excedentes_kwh": "200",
+      "precio_excedentes_eur_kwh": "0.05",
+      "aplicable_bateria_eur": "6.00",
+      "cuota_bateria_eur": "2.00"
+    }
+  ],
+  "bateria": {
+    "abono": "remanente_integro",
+    "uso": "siguiente_periodo",
+    "caducidad_meses": 6,
+    "saldos_iniciales": []
+  }
+}

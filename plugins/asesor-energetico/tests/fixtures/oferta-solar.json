@@ -1,0 +1,25 @@
+{
+  "fuente": "Ejemplo ficticio de ficha normalizada",
+  "consultado_utc": "2026-03-10T12:00:00+00:00",
+  "perfil": {"periodo": "factura", "dias": 30, "total_kwh_consulta": 200},
+  "oferta": {
+    "id": 90001,
+    "comercializadora": "Energía de Ejemplo",
+    "tarifa": "Solar Tres Franjas",
+    "importe_periodo_eur": 52,
+    "compensa_excedentes": true,
+    "penalizacion": false,
+    "servicios_adicionales": true,
+    "validez": "Solo nuevos clientes con autoconsumo."
+  },
+  "detalle": {
+    "condiciones": "Precios sin impuestos.\nTérmino de potencia\nP1 = 32,85 €/kW año\nP2 = 0,02 €/kW/día\nEnergía punta 0,18 €/kWh, llano 0,14 €/kWh y valle 0,10 €/kWh.\nPromoción del 10 % sobre el término de energía durante los primeros 3 meses.\nCompensación de excedentes a 50 €/MWh.\nLa batería virtual es obligatoria y cuesta 3 €/mes. El saldo caduca a los 6 meses.",
+    "limitaciones": "Solo para nuevos clientes con potencia contratada de hasta 10 kW.",
+    "validez": "Oferta válida desde 01-ene-2026 hasta 31-dic-2026",
+    "penalizacion": "Sin compromiso de permanencia.",
+    "revision": "Revisión anual conforme al IPC.",
+    "servicios_obligatorios": "Batería virtual",
+    "informacion_adicional": "El saldo solo se aplica al mismo suministro.",
+    "desglose_total": [{"cabecera": "Total", "valor": 52}]
+  }
+}

@@ -1,0 +1,1 @@
+https://comparador.cnmc.gob.es/comparador/QRE?cp=08001&peaje=18&com=R2-000&tc=E0&pP1=3.45kW&pP2=4.60kW&caP1=800&caP2=1000&caP3=1200&iniA=2024-11-30&finA=2025-11-30&cfP1=50kWh&cfP2=60kWh&cfP3=90kWh&iniF=2025-10-31&finF=2025-11-30&imp=65,00eur&prP1=26.123456&prE1=0.15&prE2=0.12&prE3=0.10&finContrato=2026-07-01&tf=N&fFact=2025-12-03

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "asesor-energetico",
+  "version": "1.0.0-beta.1",
+  "description": "Interpreta facturas de luz y compara tarifas eléctricas domésticas en España con herramientas locales.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Asesor Energético",
+        "shortDescription": "Compara tarifas de luz",
+        "longDescription": "Analiza facturas, consumo horario, autoconsumo y potencia. Compara costes para el mismo periodo y genera informes en tu Mac. Versión beta para pruebas.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Prueba el asesor con la factura y la oferta ficticias del plugin sin consultar internet.",
+          "¿Cuánto he consumido este mes y cuánto en los últimos doce meses?",
+          "Compara estas dos tarifas con mi consumo y revisa las cuotas obligatorias."
+        ]
+      }
+    }
+  }
+}

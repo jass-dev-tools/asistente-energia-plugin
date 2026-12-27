@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--ink:#112f40;--blue:#184d6b;--green:#00695c;--sea:#058779;--mint:#ccf2df;--sand:#fff3dc;--sun:#df8b22;--muted:#486470;--line:#d5e0e1}
+body{margin:0;color:var(--ink);background:#e5eceb;font:15px/1.45 Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100%,210mm);margin:auto}
+article{background:white;min-height:296mm;margin:28px 0;padding:40px 49px 33px;display:flex;flex-direction:column;box-shadow:0 10px 40px #133d4212}
+header,footer,.row,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px}
+header strong{display:flex;align-items:center;gap:9px;font-size:16px;letter-spacing:-.3px}
+footer{padding-top:17px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.spacer{flex:1;min-height:22px}
+header span,.sub,small{font-size:13px;color:var(--muted)}
+section{break-inside:avoid}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal 40px/1.1 Georgia,serif;letter-spacing:-1.3px;margin:6px 0 11px;text-wrap:balance}
+h3{font-size:19px;letter-spacing:-.45px;margin:22px 0 8px}
+p{margin-top:7px}
+.kicker,th{font-size:11.5px;font-weight:bold;text-transform:uppercase;letter-spacing:1.35px;color:var(--green)}
+.hero{background:var(--ink);padding:24px 27px 23px;color:white;position:relative;overflow:hidden;border-radius:4px;margin:18px 0 1px}
+.hero .kicker{color:var(--mint)}
+.hero .big{font-size:49px;letter-spacing:-2px;font-weight:bold;line-height:1.17;margin:5px 0}
+.hero p{font-size:15px;max-width:84%;position:relative}
+.hero svg{position:absolute;right:0;top:0;width:170px;height:120px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 6px}
+.stats div{border-left:2px solid #8bcdb9;padding-left:13px}
+.stats strong{font-size:23px;display:block;letter-spacing:-.55px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:11px;letter-spacing:.55px;color:var(--muted);background:#eff4f4}
+td:first-child,th:first-child{text-align:left}
+tfoot td{color:var(--green);font-weight:bold;background:#e3f5ed;border:0}
+.dense td{padding:5px 8px}
+.callout{background:#e7f6f0;padding:15px 19px;margin-top:18px;border-left:3px solid var(--sea);font-size:14px}
+.warn{background:var(--sand);border-color:var(--sun)}
+.callout strong{display:block;font-size:15px}
+.callout p{margin:3px 0 0}
+.legend{justify-content:start;gap:24px;margin-top:14px;font-size:13px}
+.legend span:before{content:"";display:inline-block;width:11px;height:11px;background:var(--sea);margin-right:6px;border-radius:2px;vertical-align:-1px}
+.legend span+span:before{background:var(--sun)}
+.chart{display:block;width:100%;margin:7px 0 4px;overflow:visible}
+.chart text{font:12px Arial,sans-serif;fill:var(--muted)}
+.chart rect:hover{opacity:.7}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:14px}
+.pair section{border-top:2px solid var(--line);padding-top:10px;font-size:14px}
+.pair b{font-size:16px}
+li{padding-left:4px;margin:8px 0}
+ol,ul{padding-left:21px;margin:4px 0 8px}
+li::marker{font-weight:bold;color:var(--sea)}
+a{color:var(--green);text-underline-offset:3px}
+.sources{font-size:13px;line-height:1.7;color:var(--muted)}
+@media screen and (max-width:690px){
+ article{padding:24px 16px;min-height:auto;margin:9px 0}
+ header,.legend,footer{flex-wrap:wrap}
+ .pair,.stats{grid-template-columns:1fr;gap:12px}
+ h1,h2{font-size:32px}.hero .big{font-size:38px}.hero svg{display:none}.hero p{max-width:none}
+ .scroll{overflow-x:auto}.scroll table,.chart{min-width:540px}
+}
+@page{size:A4;margin:0}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:white}
+ article{margin:0;box-shadow:none;break-after:page}
+ article:last-child{break-after:auto}
+}
+@media print{
+ article{padding:34px 46px 26px}
+ header{margin-bottom:20px;padding-bottom:11px}
+ footer{padding-top:12px}
+ .spacer{min-height:12px}
+ .hero{margin-top:12px;padding:20px 24px}
+ .stats{margin-top:13px}
+ h3{margin-top:16px}
+ .chart{height:194px;margin:4px 0}
+ .callout{margin-top:14px;padding:13px 17px}
+ .dense td{padding:4px 7px}
+}

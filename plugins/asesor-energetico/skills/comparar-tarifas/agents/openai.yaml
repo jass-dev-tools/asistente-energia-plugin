@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comparar tarifas"
+  short_description: "Simula el coste y el ahorro con tu consumo eléctrico"
+  default_prompt: "Usa $comparar-tarifas para calcular cuánto habría pagado con estas ofertas según mi factura."
